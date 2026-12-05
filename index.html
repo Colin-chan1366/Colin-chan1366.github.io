@@ -105,7 +105,7 @@
             <span class="venue-text">AAAI Conference on Artificial Intelligence, 2027</span>
           </div>
           <p class="pub-desc">
-            A training-free test-time scaling framework (Question-Code Verification) combining covariance-whitened auxiliary question selection with Mahalanobis feasible-code projection; improves 16/16 VLM–benchmark pairs (+4.5 pp macro accuracy to 78.4%, +2.6 pp over FLOP-matched MCTS at &minus;33.7% latency) while correcting 27.3% of initial errors.
+            We introduce <strong>Question-Code Verification (QCV)</strong>, a training-free test-time scaling framework that treats auxiliary questions as error-correcting codes for multimodal reasoning. By combining covariance-whitened question selection with Mahalanobis feasible-code projection, QCV reliably corrects initial reasoning errors across vision-language models at substantially lower latency than search-based baselines.
           </p>
           <div class="pub-links">
             <a class="pill" href="https://openreview.net/forum?id=9WyoiiXwzI" target="_blank" rel="noopener">OpenReview</a>
@@ -139,7 +139,7 @@
             <span class="venue-text">Manuscript Under Review, 2026</span>
           </div>
           <p class="pub-desc">
-            Diagnoses meta-forgetting in self-evolving LLM agents and proposes Improvement Function Replay (IFR) with fixed-anchor reservoir probes and provable non-accumulating inverse-KL retention bounds; leads 12/12 endpoints across 5 benchmarks and reaches 31.9% on Terminal-Bench 2.0 (+2.9 pp vs. HGM).
+            Self-evolving language-model agents can lose previously acquired abilities to generate effective updates even as task performance rises&mdash;a failure we term <em>meta-forgetting</em>. We introduce <strong>Improvement Function Replay (IFR)</strong>, which revisits frozen historical agent states to select strategy updates that maximize current gains while preserving prior improvement ability under a limited replay budget.
           </p>
           <div class="pub-links">
             <!-- Add arXiv link once posted publicly -->
@@ -169,7 +169,7 @@
             <span class="venue-text">Manuscript Under Review, 2026</span>
           </div>
           <p class="pub-desc">
-            A &lt;30M-parameter geometry-aware condition router atop frozen SVD using zero-parameter per-pixel reliability maps (depth, RAFT flow, CoTracker) to route appearance, geometry, motion, and prior cues via residual adapters and temporal LoRA; achieves SOTA on Kubric-4D (+2.11 dB PSNR, &minus;37.1 FVD) and &minus;37.9 FVD zero-shot on DAVIS.
+            Video re-rendering from a monocular source video must reconcile four heterogeneous conditions&mdash;source appearance, camera geometry, motion correspondences, and a generative prior&mdash;whose reliability varies across space and time. Inspired by precision-weighted sensory integration, <strong>GeoRouter</strong> computes zero-parameter per-pixel geometric reliability maps to dynamically route condition features into a frozen video diffusion model via lightweight adapters and LoRA (&lt;30M trainable parameters), improving geometric consistency, identity preservation, and camera control.
           </p>
           <div class="pub-links">
             <!-- Add arXiv link once posted publicly -->
@@ -195,11 +195,7 @@
               <strong>XGRIDS, Inc.</strong> · <span class="muted">Shenzhen, China</span>
               <div class="tl-role">AIGC Machine Learning Engineer (3D Generation &amp; Reconstruction)</div>
             </div>
-            <div class="tl-date">May 2026 – Present</div>
           </div>
-          <p class="tl-desc">
-            Watertight mesh post-processing (TRELLIS.2, SI=0, &minus;68.5% faces on HY3D-500), multimodal 3D semantic retrieval for static/dynamic Mesh &amp; 3DGS (97.29% Hard R@1, 0.9838 MRR), and skill-routed 3D printable mesh &amp; neuro-symbolic articulation agent SDKs.
-          </p>
         </div>
 
         <div class="tl-item">
@@ -208,11 +204,7 @@
               <strong>TeleAI, Inc.</strong> · <span class="muted">Beijing, China</span>
               <div class="tl-role">Visual Generative Model Algorithms Research Intern</div>
             </div>
-            <div class="tl-date">Jan – Apr 2025</div>
           </div>
-          <p class="tl-desc">
-            Multimodal data curation &amp; Qwen2.5 LoRA reasoning research; DiT module migration, multi-GPU EliGen inference, INT8 quantization, and ComfyUI visual generation workflows.
-          </p>
         </div>
 
         <div class="tl-item">
@@ -221,11 +213,7 @@
               <strong>SparkAI, Inc.</strong> · <span class="muted">Beijing, China</span>
               <div class="tl-role">AIGC Algorithms Research Intern</div>
             </div>
-            <div class="tl-date">Sep – Dec 2024</div>
           </div>
-          <p class="tl-desc">
-            Depth-conditioned text-to-image generation (Depth-Adapter), LLM-assisted animation scriptwriting, and LoRA / ComfyUI pipelines for three-view character generation.
-          </p>
         </div>
 
         <div class="tl-item">
@@ -234,41 +222,20 @@
               <strong>NetEase, Inc.</strong> · <span class="muted">Hangzhou, China</span>
               <div class="tl-role">Data Scientist Intern</div>
             </div>
-            <div class="tl-date">Jun – Aug 2023</div>
           </div>
-          <p class="tl-desc">
-            Streaming volume forecasting (XGBoost/CatBoost, +20% accuracy) and UGC sentiment analysis (TF-IDF + PCA, +25% accuracy) for NetEase Cloud Music.
-          </p>
         </div>
       </div>
     </section>
 
-    <!-- Education & Awards -->
+    <!-- Education -->
     <section id="education" class="section">
-      <h2>Education &amp; Honors</h2>
-      <div class="two-col">
-        <div>
-          <div class="edu-item">
-            <div class="tl-head">
-              <strong>Columbia University</strong>
-              <span class="tl-date">Sep 2023 – Dec 2025</span>
-            </div>
-            <div class="tl-role">Master of Statistics, Machine Learning Track · GPA 3.56 / 4.00</div>
-          </div>
-          <div class="edu-item">
-            <div class="tl-head">
-              <strong>University of New South Wales (UNSW)</strong>
-              <span class="tl-date">Sep 2019 – Jun 2023</span>
-            </div>
-            <div class="tl-role">Bachelor of Data Science, Computational Data Science Track · GPA 3.71 / 4.00</div>
-          </div>
+      <h2>Education</h2>
+      <div class="timeline">
+        <div class="edu-item">
+          <strong>Columbia University</strong>
         </div>
-
-        <div>
-          <ul class="awards-list">
-            <li><strong>Gold Medal (1st Place)</strong>, Travelers NESS Statathon <span class="muted">(Spring 2024)</span></li>
-            <li><strong>5th Place</strong>, UCLA &times; GES Trustworthy AI Hackathon <span class="muted">(Spring 2024)</span></li>
-          </ul>
+        <div class="edu-item">
+          <strong>University of New South Wales (UNSW)</strong>
         </div>
       </div>
     </section>
