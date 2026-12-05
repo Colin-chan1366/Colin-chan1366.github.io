@@ -3,104 +3,142 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jianfeng Chen</title>
-  <meta name="description" content="Jianfeng Chen — Machine Learning & 3D Vision Researcher. Multimodal Reasoning, Self-Evolving LLM Agents, and 3D-Consistent Video & Mesh Generation." />
+  <meta name="theme-color" content="#00369f" />
+  <title>Jianfeng Chen - Homepage</title>
+  <meta name="description" content="Jianfeng Chen — Multimodal Reasoning, Self-Evolving LLM Agents, and 3D-Consistent Generative Vision." />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- Top Navigation -->
-  <header class="topbar">
-    <div class="container topbar-inner">
-      <a class="brand" href="#top">Jianfeng Chen</a>
-      <nav class="nav">
-        <a href="#about">About</a>
+  <!-- Sticky Top Masthead -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <nav class="greedy-nav" aria-label="Primary">
+        <a class="site-title" href="#about">Homepage</a>
+        <a href="#about">About Me</a>
         <a href="#news">News</a>
         <a href="#publications">Publications</a>
-        <a href="#experience">Experience</a>
+        <a href="#experience">Industry Experience</a>
         <a href="#education">Education</a>
         <a href="files/Jianfeng_Chen_CV.pdf" target="_blank" rel="noopener">CV</a>
       </nav>
     </div>
   </header>
 
-  <main id="top" class="container">
+  <!-- Two-Column Main Layout -->
+  <div id="main">
 
-    <!-- Bio / Hero Section -->
-    <section id="about" class="hero">
-      <div class="hero-text">
-        <h1>Jianfeng Chen</h1>
+    <!-- Sticky Left Sidebar -->
+    <aside class="sidebar">
+      <div class="profile-box">
+        <div class="avatar-wrap">
+          <img src="images/avatar.jpg" alt="Jianfeng Chen" class="avatar" />
+        </div>
+        <div class="author-content">
+          <h3 class="author-name">Jianfeng Chen</h3>
+          <p class="author-bio">
+            Working on multimodal reasoning, self-evolving LLM agents, and 3D-consistent generative vision.
+          </p>
+        </div>
 
-        <p>
-          I am currently an AIGC Machine Learning Engineer at <strong>XGRIDS, Inc.</strong> (Shenzhen, China), working on 3D generation, watertight mesh reconstruction, multimodal 3D retrieval, and neuro-symbolic articulation agents. Previously, I earned my Master of Statistics (Machine Learning Track) from <strong>Columbia University</strong> (2025) and my Bachelor of Data Science (Computational Data Science Track) from the <strong>University of New South Wales (UNSW)</strong> (2023).
-        </p>
-
-        <p>
-          My research interests lie at the intersection of <strong>Multimodal Reasoning &amp; Test-Time Scaling</strong>, <strong>Self-Evolving LLM Agents</strong>, and <strong>3D-Consistent Generative Vision</strong>. Prior to XGRIDS, I completed research internships at <strong>TeleAI</strong>, <strong>SparkAI</strong>, and <strong>NetEase</strong>.
-        </p>
-
-        <p class="callout">
-          <strong>Seeking Ph.D. Admission (2027):</strong> I am actively applying for Ph.D. programs in CS, AI, and ECE. Feel free to reach out via email to connect or discuss research!
-        </p>
-
-        <div class="links">
-          <button id="email-copy-btn" class="link-btn" type="button" onclick="copyEmail()">Email</button><span id="email-copied" class="copied-badge" hidden>Copied!</span>
-          <span class="sep">/</span>
-          <a href="files/Jianfeng_Chen_CV.pdf" target="_blank" rel="noopener">CV</a>
-          <span class="sep">/</span>
-          <a href="https://github.com/ColinChan1366" target="_blank" rel="noopener">GitHub</a>
-          <!-- Uncomment and add your real Google Scholar URL when ready:
-          <span class="sep">/</span>
-          <a href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener">Google Scholar</a>
+        <ul class="author-urls">
+          <li class="meta-item">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            <span>Shenzhen, China</span>
+          </li>
+          <li>
+            <button type="button" class="sidebar-btn" onclick="copyEmail()">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              <span>Email</span>
+            </button>
+            <span id="email-copied" class="copied-badge" hidden>Copied!</span>
+          </li>
+          <li>
+            <a href="files/Jianfeng_Chen_CV.pdf" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm1 7V3.5L18.5 7H15zM8 13h8v1.5H8V13zm0 3h8v1.5H8V16zm0-6h5v1.5H8V10z"/></svg>
+              <span>Curriculum Vitae</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/ColinChan1366" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.95c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11.04 11.04 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.58.23 2.75.11 3.04.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.42.36.79 1.06.79 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              <span>GitHub</span>
+            </a>
+          </li>
+          <!-- Uncomment and add your Google Scholar URL when ready:
+          <li>
+            <a href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-7 9.18V16l7 3.82L19 16v-3.82l-7 3.82-7-3.82z"/></svg>
+              <span>Google Scholar</span>
+            </a>
+          </li>
           -->
-        </div>
+        </ul>
       </div>
+    </aside>
 
-      <div class="hero-photo">
-        <img src="images/avatar.jpg" alt="Portrait of Jianfeng Chen" />
-      </div>
-    </section>
+    <!-- Right Main Content -->
+    <article class="page-content">
 
-    <!-- News Section -->
-    <section id="news" class="section">
-      <h2>News</h2>
-      <ul class="news-list">
-        <li>
-          <span class="news-date">2026</span>
-          <span>Our first-author paper <em>Questions as Codes: Correcting Multimodal Reasoning at Test Time</em> has been accepted to <strong>AAAI 2027</strong>!</span>
-        </li>
-      </ul>
-    </section>
+      <!-- About Me -->
+      <section id="about" class="content-section">
+        <h1>👋 About Me</h1>
+        <p>
+          I am currently an AIGC Machine Learning Engineer at <strong>XGRIDS, Inc.</strong>, working on 3D generation, watertight mesh reconstruction, multimodal 3D retrieval, and neuro-symbolic articulation agents. Previously, I earned my M.S. in Statistics from <strong>Columbia University</strong> and my B.S. in Data Science from the <strong>University of New South Wales (UNSW)</strong>.
+        </p>
+        <p>
+          My research sits at the intersection of <strong>multimodal reasoning</strong>, <strong>self-evolving LLM agents</strong>, and <strong>3D-consistent generative vision</strong>. Concretely, I focus on:
+        </p>
+        <ul class="research-list">
+          <li>
+            <strong>Multimodal Reasoning &amp; Test-Time Scaling</strong> &mdash; training-free verification frameworks that treat auxiliary questions as error-correcting codes to reliably correct reasoning errors across vision-language models.
+          </li>
+          <li>
+            <strong>Self-Evolving LLM Agents</strong> &mdash; diagnosing and mitigating <em>meta-forgetting</em> so language-model agents retain and refine their own update strategies over sustained adaptation.
+          </li>
+          <li>
+            <strong>3D-Consistent Generative Vision &amp; Reconstruction</strong> &mdash; geometry-aware condition routing for dynamic video re-rendering, watertight mesh post-processing, and multimodal 3D retrieval.
+          </li>
+        </ul>
+        <p class="seek-note">
+          <strong>Seeking Ph.D. Admission (2027):</strong> I am actively applying for Ph.D. programs in CS, AI, and ECE. I am always happy to discuss research and open to collaboration &mdash; feel free to reach out via
+          <button type="button" class="inline-btn" onclick="copyEmail()">email</button>.
+        </p>
+      </section>
 
-    <!-- Publications Section -->
-    <section id="publications" class="section">
-      <h2>Selected Publications &amp; Preprints</h2>
+      <!-- News -->
+      <section id="news" class="content-section">
+        <h1>🔥 News</h1>
+        <ul class="news-list">
+          <li>
+            <em>2026:</em> 🎉 <strong>Questions as Codes: Correcting Multimodal Reasoning at Test Time</strong> is accepted to <strong>AAAI 2027</strong>!
+          </li>
+        </ul>
+      </section>
 
-      <!-- Paper 1 -->
-      <article class="pub-card highlight no-thumb">
-        <!-- Uncomment when you add a paper teaser image to images/qcv.png:
-        <div class="pub-thumb">
-          <img src="images/qcv.png" alt="Questions as Codes teaser" />
-        </div>
-        -->
-        <div class="pub-body">
-          <h3 class="pub-title">Questions as Codes: Correcting Multimodal Reasoning at Test Time</h3>
-          <div class="pub-authors"><strong>Jianfeng Chen</strong>, Meimei Zhang, Shangqing Shi, Haoliang Zhang, Xiaoxuan Sun, Xander Zhang</div>
-          <div class="pub-venue">
+      <!-- Publications -->
+      <section id="publications" class="content-section">
+        <h1>📝 Publications</h1>
+
+        <div class="pub-item">
+          <div class="pub-header">
             <span class="badge badge-accepted">AAAI 2027</span>
-            <span class="venue-text">AAAI Conference on Artificial Intelligence, 2027</span>
+            <span class="pub-title">Questions as Codes: Correcting Multimodal Reasoning at Test Time</span>
           </div>
-          <p class="pub-desc">
+          <div class="pub-authors">
+            <strong>Jianfeng Chen</strong>, Meimei Zhang, Shangqing Shi, Haoliang Zhang, Xiaoxuan Sun, Xander Zhang
+          </div>
+          <div class="pub-meta">
+            <span class="venue-strong">AAAI Conference on Artificial Intelligence (AAAI), 2027</span>
+            <span class="meta-sep">&middot;</span>
+            <em>First Author</em>
+            <span class="meta-sep">|</span>
+            <a href="https://openreview.net/forum?id=9WyoiiXwzI" target="_blank" rel="noopener">[OpenReview]</a>
+            <button type="button" class="bib-btn" onclick="toggleBib('bib-qcv')">[BibTeX]</button>
+          </div>
+          <p class="pub-note">
             We introduce <strong>Question-Code Verification (QCV)</strong>, a training-free test-time scaling framework that treats auxiliary questions as error-correcting codes for multimodal reasoning. By combining covariance-whitened question selection with Mahalanobis feasible-code projection, QCV reliably corrects initial reasoning errors across vision-language models at substantially lower latency than search-based baselines.
           </p>
-          <div class="pub-links">
-            <a class="pill" href="https://openreview.net/forum?id=9WyoiiXwzI" target="_blank" rel="noopener">OpenReview</a>
-            <!-- Add arXiv / Code links once public:
-            <a class="pill" href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank" rel="noopener">arXiv</a>
-            <a class="pill" href="https://github.com/ColinChan1366/..." target="_blank" rel="noopener">Code</a>
-            -->
-            <button class="pill pill-btn" type="button" onclick="toggleBib('bib-qcv')">BibTeX</button>
-          </div>
           <pre id="bib-qcv" class="bibtex" hidden>@inproceedings{chen2027questions,
   title={Questions as Codes: Correcting Multimodal Reasoning at Test Time},
   author={Chen, Jianfeng and Zhang, Meimei and Shi, Shangqing and Zhang, Haoliang and Sun, Xiaoxuan and Zhang, Xander},
@@ -108,29 +146,25 @@
   year={2027}
 }</pre>
         </div>
-      </article>
 
-      <!-- Paper 2 (Double-blind safe on public site: no conference name / anonymous OpenReview link) -->
-      <article class="pub-card no-thumb">
-        <!-- Uncomment when you add a paper teaser image to images/ifr.png:
-        <div class="pub-thumb">
-          <img src="images/ifr.png" alt="Meta-Forgetting IFR teaser" />
-        </div>
-        -->
-        <div class="pub-body">
-          <h3 class="pub-title">Learning Not to Forget How to Improve: Meta-Forgetting in Self-Evolving Agents</h3>
-          <div class="pub-authors"><strong>Jianfeng Chen</strong>, Meijia Chen, Yi Ge, Shuwen Zhou, Fengjiao Sheng, Yuxuan Fang, Shuhan Sun, Ruixin Li, Lingzhi Yang, Xander Zhang</div>
-          <div class="pub-venue">
-            <span class="badge badge-preprint">ICLR 2027</span>
-            <span class="venue-text">International Conference on Learning Representations (Under Review), 2027</span>
+        <div class="pub-item">
+          <div class="pub-header">
+            <span class="badge badge-review">ICLR 2027</span>
+            <span class="pub-title">Learning Not to Forget How to Improve: Meta-Forgetting in Self-Evolving Agents</span>
           </div>
-          <p class="pub-desc">
+          <div class="pub-authors">
+            <strong>Jianfeng Chen</strong>, Meijia Chen, Yi Ge, Shuwen Zhou, Fengjiao Sheng, Yuxuan Fang, Shuhan Sun, Ruixin Li, Lingzhi Yang, Xander Zhang
+          </div>
+          <div class="pub-meta">
+            <span class="venue-strong">International Conference on Learning Representations (ICLR), 2027</span>
+            <span class="meta-sep">&middot;</span>
+            <em>Under Review</em>
+            <span class="meta-sep">|</span>
+            <button type="button" class="bib-btn" onclick="toggleBib('bib-ifr')">[BibTeX]</button>
+          </div>
+          <p class="pub-note">
             Self-evolving language-model agents can lose previously acquired abilities to generate effective updates even as task performance rises&mdash;a failure we term <em>meta-forgetting</em>. We introduce <strong>Improvement Function Replay (IFR)</strong>, which revisits frozen historical agent states to select strategy updates that maximize current gains while preserving prior improvement ability under a limited replay budget.
           </p>
-          <div class="pub-links">
-            <!-- Add arXiv link once posted publicly -->
-            <button class="pill pill-btn" type="button" onclick="toggleBib('bib-ifr')">BibTeX</button>
-          </div>
           <pre id="bib-ifr" class="bibtex" hidden>@article{chen2026metaforgetting,
   title={Learning Not to Forget How to Improve: Meta-Forgetting in Self-Evolving Agents},
   author={Chen, Jianfeng and Chen, Meijia and Ge, Yi and Zhou, Shuwen and Sheng, Fengjiao and Fang, Yuxuan and Sun, Shuhan and Li, Ruixin and Yang, Lingzhi and Zhang, Xander},
@@ -138,29 +172,25 @@
   year={2026}
 }</pre>
         </div>
-      </article>
 
-      <!-- Paper 3 (Double-blind safe on public site) -->
-      <article class="pub-card no-thumb">
-        <!-- Uncomment when you add a paper teaser image to images/georouter.png:
-        <div class="pub-thumb">
-          <img src="images/georouter.png" alt="GeoRouter teaser" />
-        </div>
-        -->
-        <div class="pub-body">
-          <h3 class="pub-title">GeoRouter: Geometry-Aware Condition Routing for Dynamic 3D-Consistent Video Re-rendering</h3>
-          <div class="pub-authors"><strong>Jianfeng Chen</strong>, Yueying Zhu, Jiajian Li, Zishen Guo</div>
-          <div class="pub-venue">
-            <span class="badge badge-preprint">CVPR 2027</span>
-            <span class="venue-text">IEEE/CVF Conference on Computer Vision and Pattern Recognition (Under Review), 2027</span>
+        <div class="pub-item">
+          <div class="pub-header">
+            <span class="badge badge-review">CVPR 2027</span>
+            <span class="pub-title">GeoRouter: Geometry-Aware Condition Routing for Dynamic 3D-Consistent Video Re-rendering</span>
           </div>
-          <p class="pub-desc">
+          <div class="pub-authors">
+            <strong>Jianfeng Chen</strong>, Yueying Zhu, Jiajian Li, Zishen Guo
+          </div>
+          <div class="pub-meta">
+            <span class="venue-strong">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2027</span>
+            <span class="meta-sep">&middot;</span>
+            <em>Under Review</em>
+            <span class="meta-sep">|</span>
+            <button type="button" class="bib-btn" onclick="toggleBib('bib-georouter')">[BibTeX]</button>
+          </div>
+          <p class="pub-note">
             Video re-rendering from a monocular source video must reconcile four heterogeneous conditions&mdash;source appearance, camera geometry, motion correspondences, and a generative prior&mdash;whose reliability varies across space and time. Inspired by precision-weighted sensory integration, <strong>GeoRouter</strong> computes zero-parameter per-pixel geometric reliability maps to dynamically route condition features into a frozen video diffusion model via lightweight adapters and LoRA (&lt;30M trainable parameters), improving geometric consistency, identity preservation, and camera control.
           </p>
-          <div class="pub-links">
-            <!-- Add arXiv link once posted publicly -->
-            <button class="pill pill-btn" type="button" onclick="toggleBib('bib-georouter')">BibTeX</button>
-          </div>
           <pre id="bib-georouter" class="bibtex" hidden>@article{chen2026georouter,
   title={GeoRouter: Geometry-Aware Condition Routing for Dynamic 3D-Consistent Video Re-rendering},
   author={Chen, Jianfeng and Zhu, Yueying and Li, Jiajian and Guo, Zishen},
@@ -168,73 +198,30 @@
   year={2026}
 }</pre>
         </div>
-      </article>
-    </section>
+      </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="section">
-      <h2>Industry Experience</h2>
-      <div class="timeline">
-        <div class="tl-item">
-          <div class="tl-head">
-            <div>
-              <strong>XGRIDS, Inc.</strong> · <span class="muted">Shenzhen, China</span>
-              <div class="tl-role">AIGC Machine Learning Engineer (3D Generation &amp; Reconstruction)</div>
-            </div>
-          </div>
-        </div>
+      <!-- Industry Experience -->
+      <section id="experience" class="content-section">
+        <h1>💼 Industry Experience</h1>
+        <ul class="clean-list">
+          <li><strong>XGRIDS, Inc.</strong>, Shenzhen, China &mdash; <em>AIGC Machine Learning Engineer (3D Generation &amp; Reconstruction)</em></li>
+          <li><strong>TeleAI, Inc.</strong>, Beijing, China &mdash; <em>Visual Generative Model Algorithms Research Intern</em></li>
+          <li><strong>SparkAI, Inc.</strong>, Beijing, China &mdash; <em>AIGC Algorithms Research Intern</em></li>
+          <li><strong>NetEase, Inc.</strong>, Hangzhou, China &mdash; <em>Data Scientist Intern</em></li>
+        </ul>
+      </section>
 
-        <div class="tl-item">
-          <div class="tl-head">
-            <div>
-              <strong>TeleAI, Inc.</strong> · <span class="muted">Beijing, China</span>
-              <div class="tl-role">Visual Generative Model Algorithms Research Intern</div>
-            </div>
-          </div>
-        </div>
+      <!-- Education -->
+      <section id="education" class="content-section">
+        <h1>📖 Education</h1>
+        <ul class="clean-list">
+          <li>M.S. in Statistics, <strong>Columbia University</strong>, New York, USA</li>
+          <li>B.S. in Data Science, <strong>University of New South Wales (UNSW)</strong>, Sydney, Australia</li>
+        </ul>
+      </section>
 
-        <div class="tl-item">
-          <div class="tl-head">
-            <div>
-              <strong>SparkAI, Inc.</strong> · <span class="muted">Beijing, China</span>
-              <div class="tl-role">AIGC Algorithms Research Intern</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-head">
-            <div>
-              <strong>NetEase, Inc.</strong> · <span class="muted">Hangzhou, China</span>
-              <div class="tl-role">Data Scientist Intern</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education -->
-    <section id="education" class="section">
-      <h2>Education</h2>
-      <div class="timeline">
-        <div class="edu-item">
-          <strong>Columbia University</strong>
-          <div class="tl-role">M.S. in Statistics</div>
-        </div>
-        <div class="edu-item">
-          <strong>University of New South Wales (UNSW)</strong>
-          <div class="tl-role">B.S. in Data Science</div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <span>&copy; 2026 Jianfeng Chen · Built with clean HTML &amp; CSS, hosted on GitHub Pages.</span>
-    </div>
-  </footer>
+    </article>
+  </div>
 
   <script>
     function toggleBib(id) {
@@ -247,7 +234,7 @@
       const badge = document.getElementById('email-copied');
       const showCopied = () => {
         if (!badge) return;
-        badge.textContent = 'Copied: ' + email;
+        badge.textContent = 'Copied!';
         badge.hidden = false;
         clearTimeout(window._copyTimer);
         window._copyTimer = setTimeout(() => { badge.hidden = true; }, 2200);
