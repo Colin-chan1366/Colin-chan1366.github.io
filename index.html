@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jianfeng Chen</title>
+  <meta name="description" content="Jianfeng Chen — Machine Learning & 3D Vision Researcher. Multimodal Reasoning, Self-Evolving LLM Agents, and 3D-Consistent Video & Mesh Generation." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">Jianfeng Chen</a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#news">News</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="files/Jianfeng_Chen_CV.pdf" target="_blank" rel="noopener">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+
+    <!-- Bio / Hero Section -->
+    <section id="about" class="hero">
+      <div class="hero-text">
+        <h1>Jianfeng Chen</h1>
+        <p class="subtitle">AIGC Machine Learning Engineer · Prospective Ph.D. Applicant (CS / AI / ECE)</p>
+
+        <p>
+          I am currently an AIGC Machine Learning Engineer at <strong>XGRIDS, Inc.</strong> (Shenzhen, China), working on 3D generation, watertight mesh reconstruction, multimodal 3D retrieval, and neuro-symbolic articulation agents. Previously, I earned my Master of Statistics (Machine Learning Track) from <strong>Columbia University</strong> (2025) and my Bachelor of Data Science (Computational Data Science Track) from the <strong>University of New South Wales (UNSW)</strong> (2023).
+        </p>
+
+        <p>
+          My research interests lie at the intersection of <strong>Multimodal Reasoning &amp; Test-Time Scaling</strong>, <strong>Self-Evolving LLM Agents</strong>, and <strong>3D-Consistent Generative Vision</strong>. Prior to XGRIDS, I completed research internships at <strong>TeleAI</strong>, <strong>SparkAI</strong>, and <strong>NetEase</strong>.
+        </p>
+
+        <p class="callout">
+          <strong>Prospective Ph.D. Student:</strong> I am actively seeking Ph.D. opportunities in CS / AI / ECE (2027/2028). Feel free to reach out via email!
+        </p>
+
+        <div class="links">
+          <a href="mailto:jc6175@columbia.edu">Email</a>
+          <span class="sep">/</span>
+          <a href="files/Jianfeng_Chen_CV.pdf" target="_blank" rel="noopener">CV</a>
+          <span class="sep">/</span>
+          <a href="https://github.com/Colin-chan1366" target="_blank" rel="noopener">GitHub</a>
+          <!-- Uncomment and add your real Google Scholar URL when ready:
+          <span class="sep">/</span>
+          <a href="https://scholar.google.com/citations?user=YOUR_ID" target="_blank" rel="noopener">Google Scholar</a>
+          -->
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <!-- Replace images/avatar.svg with your own photo (e.g., images/avatar.jpg) -->
+        <img src="images/avatar.svg" alt="Portrait of Jianfeng Chen" />
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="section">
+      <h2>News</h2>
+      <ul class="news-list">
+        <li>
+          <span class="news-date">2026</span>
+          <span>Our first-author paper <em>Questions as Codes: Correcting Multimodal Reasoning at Test Time</em> has been accepted to <strong>AAAI 2027</strong>!</span>
+        </li>
+        <li>
+          <span class="news-date">May 2026</span>
+          <span>Joined <strong>XGRIDS, Inc.</strong> as an AIGC Machine Learning Engineer focusing on 3D generation and reconstruction.</span>
+        </li>
+        <li>
+          <span class="news-date">Dec 2025</span>
+          <span>Graduated from <strong>Columbia University</strong> with a Master of Statistics (Machine Learning Track).</span>
+        </li>
+        <li>
+          <span class="news-date">Jan 2025</span>
+          <span>Joined <strong>TeleAI, Inc.</strong> in Beijing as a Visual Generative Model Algorithms Research Intern.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="section">
+      <h2>Selected Publications &amp; Preprints</h2>
+      <p class="section-note">(* denotes equal contribution; update author lists and arXiv links as preprints are released.)</p>
+
+      <!-- Paper 1 -->
+      <article class="pub-card highlight">
+        <div class="pub-thumb">
+          <!-- Replace images/qcv.svg with a real paper teaser figure (e.g., images/qcv.png) -->
+          <img src="images/qcv.svg" alt="Questions as Codes teaser" />
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title">Questions as Codes: Correcting Multimodal Reasoning at Test Time</h3>
+          <div class="pub-authors"><strong>Jianfeng Chen</strong> (First Author)</div>
+          <div class="pub-venue">
+            <span class="badge badge-accepted">AAAI 2027</span>
+            <span class="venue-text">AAAI Conference on Artificial Intelligence, 2027</span>
+          </div>
+          <p class="pub-desc">
+            A training-free test-time scaling framework (Question-Code Verification) combining covariance-whitened auxiliary question selection with Mahalanobis feasible-code projection; improves 16/16 VLM–benchmark pairs (+4.5 pp macro accuracy to 78.4%, +2.6 pp over FLOP-matched MCTS at &minus;33.7% latency) while correcting 27.3% of initial errors.
+          </p>
+          <div class="pub-links">
+            <a class="pill" href="https://openreview.net/forum?id=9WyoiiXwzI" target="_blank" rel="noopener">OpenReview</a>
+            <!-- Add arXiv / Code links once public:
+            <a class="pill" href="https://arxiv.org/abs/XXXX.XXXXX" target="_blank" rel="noopener">arXiv</a>
+            <a class="pill" href="https://github.com/Colin-chan1366/..." target="_blank" rel="noopener">Code</a>
+            -->
+            <button class="pill pill-btn" type="button" onclick="toggleBib('bib-qcv')">BibTeX</button>
+          </div>
+          <pre id="bib-qcv" class="bibtex" hidden>@inproceedings{chen2027questions,
+  title={Questions as Codes: Correcting Multimodal Reasoning at Test Time},
+  author={Chen, Jianfeng},
+  booktitle={Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
+  year={2027}
+}</pre>
+        </div>
+      </article>
+
+      <!-- Paper 2 (Double-blind safe on public site: no conference name / anonymous OpenReview link) -->
+      <article class="pub-card">
+        <div class="pub-thumb">
+          <img src="images/ifr.svg" alt="Meta-Forgetting IFR teaser" />
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title">Learning Not to Forget How to Improve: Meta-Forgetting in Self-Evolving Agents</h3>
+          <div class="pub-authors"><strong>Jianfeng Chen</strong> (First Author)</div>
+          <div class="pub-venue">
+            <span class="badge badge-preprint">Preprint</span>
+            <span class="venue-text">Manuscript Under Review, 2026</span>
+          </div>
+          <p class="pub-desc">
+            Diagnoses meta-forgetting in self-evolving LLM agents and proposes Improvement Function Replay (IFR) with fixed-anchor reservoir probes and provable non-accumulating inverse-KL retention bounds; leads 12/12 endpoints across 5 benchmarks and reaches 31.9% on Terminal-Bench 2.0 (+2.9 pp vs. HGM).
+          </p>
+          <div class="pub-links">
+            <!-- Add arXiv link once posted publicly -->
+            <button class="pill pill-btn" type="button" onclick="toggleBib('bib-ifr')">BibTeX</button>
+          </div>
+          <pre id="bib-ifr" class="bibtex" hidden>@article{chen2026metaforgetting,
+  title={Learning Not to Forget How to Improve: Meta-Forgetting in Self-Evolving Agents},
+  author={Chen, Jianfeng},
+  journal={Preprint},
+  year={2026}
+}</pre>
+        </div>
+      </article>
+
+      <!-- Paper 3 (Double-blind safe on public site) -->
+      <article class="pub-card">
+        <div class="pub-thumb">
+          <img src="images/georouter.svg" alt="GeoRouter teaser" />
+        </div>
+        <div class="pub-body">
+          <h3 class="pub-title">GeoRouter: Geometry-Aware Condition Routing for Dynamic 3D-Consistent Video Re-rendering</h3>
+          <div class="pub-authors"><strong>Jianfeng Chen</strong> (First Author)</div>
+          <div class="pub-venue">
+            <span class="badge badge-preprint">Preprint</span>
+            <span class="venue-text">Manuscript Under Review, 2026</span>
+          </div>
+          <p class="pub-desc">
+            A &lt;30M-parameter geometry-aware condition router atop frozen SVD using zero-parameter per-pixel reliability maps (depth, RAFT flow, CoTracker) to route appearance, geometry, motion, and prior cues via residual adapters and temporal LoRA; achieves SOTA on Kubric-4D (+2.11 dB PSNR, &minus;37.1 FVD) and &minus;37.9 FVD zero-shot on DAVIS.
+          </p>
+          <div class="pub-links">
+            <!-- Add arXiv link once posted publicly -->
+            <button class="pill pill-btn" type="button" onclick="toggleBib('bib-georouter')">BibTeX</button>
+          </div>
+          <pre id="bib-georouter" class="bibtex" hidden>@article{chen2026georouter,
+  title={GeoRouter: Geometry-Aware Condition Routing for Dynamic 3D-Consistent Video Re-rendering},
+  author={Chen, Jianfeng},
+  journal={Preprint},
+  year={2026}
+}</pre>
+        </div>
+      </article>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <h2>Research &amp; Industry Experience</h2>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-head">
+            <div>
+              <strong>XGRIDS, Inc.</strong> · <span class="muted">Shenzhen, China</span>
+              <div class="tl-role">AIGC Machine Learning Engineer (3D Generation &amp; Reconstruction)</div>
+            </div>
+            <div class="tl-date">May 2026 – Present</div>
+          </div>
+          <p class="tl-desc">
+            Watertight mesh post-processing (TRELLIS.2, SI=0, &minus;68.5% faces on HY3D-500), multimodal 3D semantic retrieval for static/dynamic Mesh &amp; 3DGS (97.29% Hard R@1, 0.9838 MRR), and skill-routed 3D printable mesh &amp; neuro-symbolic articulation agent SDKs.
+          </p>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-head">
+            <div>
+              <strong>TeleAI, Inc.</strong> · <span class="muted">Beijing, China</span>
+              <div class="tl-role">Visual Generative Model Algorithms Research Intern</div>
+            </div>
+            <div class="tl-date">Jan – Apr 2025</div>
+          </div>
+          <p class="tl-desc">
+            Multimodal data curation &amp; Qwen2.5 LoRA reasoning research; DiT module migration, multi-GPU EliGen inference, INT8 quantization, and ComfyUI visual generation workflows.
+          </p>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-head">
+            <div>
+              <strong>SparkAI, Inc.</strong> · <span class="muted">Beijing, China</span>
+              <div class="tl-role">AIGC Algorithms Research Intern</div>
+            </div>
+            <div class="tl-date">Sep – Dec 2024</div>
+          </div>
+          <p class="tl-desc">
+            Depth-conditioned text-to-image generation (Depth-Adapter), LLM-assisted animation scriptwriting, and LoRA / ComfyUI pipelines for three-view character generation.
+          </p>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-head">
+            <div>
+              <strong>NetEase, Inc.</strong> · <span class="muted">Hangzhou, China</span>
+              <div class="tl-role">Data Scientist Intern</div>
+            </div>
+            <div class="tl-date">Jun – Aug 2023</div>
+          </div>
+          <p class="tl-desc">
+            Streaming volume forecasting (XGBoost/CatBoost, +20% accuracy) and UGC sentiment analysis (TF-IDF + PCA, +25% accuracy) for NetEase Cloud Music.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Awards -->
+    <section id="education" class="section">
+      <h2>Education &amp; Honors</h2>
+      <div class="two-col">
+        <div>
+          <div class="edu-item">
+            <div class="tl-head">
+              <strong>Columbia University</strong>
+              <span class="tl-date">Sep 2023 – Dec 2025</span>
+            </div>
+            <div class="tl-role">Master of Statistics, Machine Learning Track · GPA 3.56 / 4.00</div>
+          </div>
+          <div class="edu-item">
+            <div class="tl-head">
+              <strong>University of New South Wales (UNSW)</strong>
+              <span class="tl-date">Sep 2019 – Jun 2023</span>
+            </div>
+            <div class="tl-role">Bachelor of Data Science, Computational Data Science Track · GPA 3.71 / 4.00</div>
+          </div>
+        </div>
+
+        <div>
+          <ul class="awards-list">
+            <li><strong>Gold Medal (1st Place)</strong>, Travelers NESS Statathon <span class="muted">(Spring 2024)</span></li>
+            <li><strong>5th Place</strong>, UCLA &times; GES Trustworthy AI Hackathon <span class="muted">(Spring 2024)</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>&copy; 2026 Jianfeng Chen · Built with clean HTML &amp; CSS, hosted on GitHub Pages.</span>
+    </div>
+  </footer>
+
+  <script>
+    function toggleBib(id) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.hidden;
+    }
+  </script>
+</body>
+</html>
