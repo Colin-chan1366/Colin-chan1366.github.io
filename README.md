@@ -1,4 +1,4 @@
-# Jianfeng Chen — Academic Homepage (`Colin-chan1366.github.io`)
+# Jianfeng Chen — Academic Homepage (`ColinChan1366.github.io`)
 
 ## 1. 本地预览
 直接在 Finder 中双击 `index.html`，用浏览器打开即可查看实时效果。
@@ -11,17 +11,17 @@
 
 ## 3. 一键部署到 GitHub Pages
 1. 登录 GitHub，点击右上角 **`+` → `New repository`**：
-   - Repository name 填写：**`Colin-chan1366.github.io`**
+   - Repository name 填写：**`ColinChan1366.github.io`**
    - 权限选 **Public**（不要勾选 Initialize with README）
    - 点击 **Create repository**
 2. 在终端运行以下命令推送本地文件：
    ```bash
-   cd /Users/colinchan/.gemini/antigravity/scratch/Colin-chan1366.github.io
+   cd /Users/colinchan/.gemini/antigravity/scratch/ColinChan1366.github.io
    git init -b main
    git add .
    git commit -m "Initial academic homepage"
-   git remote add origin https://github.com/Colin-chan1366/Colin-chan1366.github.io.git
+   git remote add origin https://github.com/ColinChan1366/ColinChan1366.github.io.git
    git push -u origin main
    ```
 3. 打开仓库的 **`Settings` → `Pages`**，确认 Source 为 `Deploy from a branch`（`main` / `/ (root)`）。
-4. 等待 1–2 分钟，访问 **`https://colin-chan1366.github.io/`** 即可看到你的个人学术主页！
+4. 等待 1–2 分钟，访问 **`https://colinchan1366.github.io/`** 即可看到你的个人学术主页！
