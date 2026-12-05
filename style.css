@@ -132,6 +132,31 @@ a:hover {
   font-weight: 500;
 }
 
+.link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.link-btn:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+.copied-badge {
+  margin-left: 6px;
+  padding: 1px 7px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #166534;
+  background: #dcfce7;
+  border-radius: 4px;
+}
+
 .links .sep {
   color: #c2c8d2;
   margin: 0 8px;

@@ -44,7 +44,7 @@
         </p>
 
         <div class="links">
-          <a href="mailto:jc6175@columbia.edu">Email</a>
+          <button id="email-copy-btn" class="link-btn" type="button" onclick="copyEmail()">Email</button><span id="email-copied" class="copied-badge" hidden>Copied!</span>
           <span class="sep">/</span>
           <a href="files/Jianfeng_Chen_CV.pdf" target="_blank" rel="noopener">CV</a>
           <span class="sep">/</span>
@@ -240,6 +240,38 @@
     function toggleBib(id) {
       const el = document.getElementById(id);
       if (el) el.hidden = !el.hidden;
+    }
+
+    function copyEmail() {
+      const email = 'jc6175@columbia.edu';
+      const badge = document.getElementById('email-copied');
+      const showCopied = () => {
+        if (!badge) return;
+        badge.textContent = 'Copied: ' + email;
+        badge.hidden = false;
+        clearTimeout(window._copyTimer);
+        window._copyTimer = setTimeout(() => { badge.hidden = true; }, 2200);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(showCopied).catch(() => {
+          fallbackCopy(email);
+          showCopied();
+        });
+      } else {
+        fallbackCopy(email);
+        showCopied();
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
     }
   </script>
 </body>
